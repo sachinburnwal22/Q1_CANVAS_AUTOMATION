@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Q1 Canvas WebSocket Drift Sandbox</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #101820;
+        color: white;
+        text-align: center;
+      }
+
+      canvas {
+        border: 2px solid white;
+        background: #444;
+        margin-top: 20px;
+      }
+
+      #status {
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      #errorBoundary {
+        margin-top: 10px;
+        color: #ff6b6b;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Q1 Canvas State Drift Testbed</h1>
+
+    <canvas id="marketCanvas" width="600" height="350"></canvas>
+
+    <div id="status">Waiting for WebSocket stream...</div>
+    <div id="errorBoundary"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
